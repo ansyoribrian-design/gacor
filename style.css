@@ -1,0 +1,335 @@
+body {background-color: black; 
+    color: white;
+    scroll-behavior: smooth;}
+    
+
+* {margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, sans-serif;}
+    
+.navbar {display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: black ;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid #333;}
+.logo {font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;}
+.logo span { color: #00ffcc; }
+
+.nav-links {list-style: none;
+    display: flex;
+    gap: 30px;}
+
+.nav-links a {text-decoration: none;
+    color: white; 
+    font-weight: 500;
+    transition: 0.3s;}
+.nav-links a:hover { color: #00ffcc; }
+
+.btn-login {background: transparent;
+    border: 1px solid #00ffcc;
+    color: #00ffcc;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;}
+.btn-login:hover {background: #130101;
+    color: #000;}
+    
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url("image\ copy.png") center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;}
+
+.hero h1 {
+    font-size: 4rem;
+    margin-bottom: 12px;
+    text-shadow: 0 0 30px #2c07b3;}
+
+.btn-main:hover {transform: translateY(-5px);}
+.btn-main {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 35px;
+    background: goldenrod;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;}
+.game-section { padding: 100px ; }
+.section-title { margin-bottom: 40px; font-size: 2rem; border-left: 5px solid #00ffcc; padding-left: 15px; }
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 25px;}
+.game-card {width: 250px;  height: 350px;
+    background: #1a1a1d;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    border: 2px solid #333;}
+.game-card:hover {
+    transform: translateY(-10px);
+    border-color: rgb(247, 0, 255);}
+.game-img {
+    height: 80px;
+    background: #333; 
+    background-image: linear-gradient(45deg, #222, #d80f0f);}
+.game-info { padding: 20px; text-align: center; }
+.btn-play {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    background: #333;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;}
+.btn-play:hover { background: #444; }
+.modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.85);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;}
+.modal-content {
+    background: #1a1a1d;
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 300px;
+    position: relative;
+    border: 1px solid #00ffcc;}
+.close-btn {
+    position: absolute;
+    right: 20px; top: 10px;
+    font-size: 28px;
+    cursor: pointer;}
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: #252529;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 5px;}
+.jackpot-container {
+    background: #000;
+    color: gold; 
+    padding: 20px;
+    text-align: center;
+    border: 5px solid #ff0000;
+    border-radius: 15px;
+    font-family: 'Arial Black', sans-serif;
+    box-shadow: 0 0 20px #ff0000;}
+#jackpot-amount {
+    font-size: 3rem;
+    text-shadow: 2px 2px #000;}
+    
+.gambarq{ width: 100%;
+    height: 100%;
+    object-fit: cover;}
+
+.gambarw{ width: 100%;
+    height: 100%;
+    object-fit: cover;}
+
+.majong{ width: 100%;
+    height: 100%;
+    object-fit: cover;}
+
+.zeus{position: absolute;
+    bottom: 5;
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    color: white;
+    font-weight: bold;
+    font-size: 1.3rem;}
+.princes{position: absolute;
+    bottom: 5;
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    color: white;
+    font-weight: bold;
+    font-size: 1.3rem;}
+.mahjong{position: absolute;
+    bottom: 5;
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    color: white;
+    font-weight: bold;
+    font-size: 1.3rem;}
+
+div.col-sm-0 span{
+	display: none;}
+div.social{
+	width: 100%;
+	background-image: url(https://i.imgur.com/1SHCzVn.jpg);
+	background-size: contain;
+	padding: 5px 1px 10px 1px;
+	margin: auto;
+	text-align: center;}
+#ico{
+	background: #131313;
+	padding: 5px 15px 5px 15px;
+	color: #fff;
+	text-decoration: none;
+	border-radius: 5px;
+	margin: 5px 3px;
+	border: .5px solid #ffffff;
+	display: inline-block;}
+div.social img {
+	vertical-align: middle;
+	display: inline;}
+div.social p {
+	display: inline-block;
+	font-size: 14px;}
+.social {		
+left: 0;		
+width: 0;		
+position: fixed;		
+top: 110px;		
+z-index: 9999999999;		
+}
+		
+.social ul {		
+padding: 0px;		
+-webkit-transform: translate(-130px, 0);		
+-moz-transform: translate(-130px, 0);		
+-ms-transform: translate(-130px, 0);		
+-o-transform: translate(-130px, 0);		
+transform: translate(-130px, 0);		
+}
+		
+
+.social ul li {
+    display: block;
+    margin: 6px;
+    margin-left: 0px;
+    background: rgba(0, 0, 0, 0.86);
+    width: 189px;
+    text-align: right;
+    padding: 4px;
+    -webkit-border-radius: 0 20px 20px 0;
+    -moz-border-radius: 0 20px 20px 0;
+    border-radius: 0 20px 20px 0;
+    -webkit-transition: all 1s;
+    -moz-transition: all 1s;
+    -ms-transition: all 1s;
+    -o-transition: all 1s;
+    transition: all 1s;
+    height: 53px;
+    border: groove 3px #F0E68C;
+}
+		
+.social ul li:hover {		
+-webkit-transform: translate(110px, 0);		
+-moz-transform: translate(110px, 0);		
+-ms-transform: translate(110px, 0);		
+-o-transform: translate(110px, 0);		
+transform: translate(110px, 0);		
+background: rgba(59, 1, 1, 0.7);		
+}	
+
+.buttonWrap{
+     text-transform: uppercase !important;
+}
+
+
+.font1{font-size: 70px;
+font-weight: 100px;
+color: lightgrey;}
+
+
+.logo:hover {transform: translateY(-2px);cursor: pointer;}
+
+
+.btn-auth:hover {transform: translateY(-2px);cursor: pointer;}
+
+
+
+ 
+/*CONTAINER JACKPOT HUNTER*/
+.jackpot-wrapper:hover{transform: translateY(-3px);cursor: pointer;}
+.jackpot-wrapper {width: 90%; 
+            max-width: 440px; 
+            border: 3px solid goldenrod;
+            background: rgba(24, 0, 0, 0.8);
+            padding: 15px;
+            border-radius: 150px;
+            text-align: center;
+            margin: 22px auto; 
+            box-shadow: 0 0 200px rgba(236, 8, 8, 0.5);}
+         .label {color: #ffd700;
+            font-size: 15px;
+            letter-spacing: 3px;
+            margin-bottom: 5px;
+            display: block;
+            opacity: 0.7;}   
+         .amount {color: gold;
+            font-size: clamp(24px, 5vw, 40px); 
+            font-weight: 800;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);}   
+
+            
+/*METODE TOPUP*/
+.site-footer {background-color: #f8f9fa;
+  padding: 20px 0;
+  border-top: 1px solid #e7e7e7;
+  text-align: center;}
+  
+.depo{margin-bottom: 35px;}
+
+.payment-methods h3 {
+  font-size: 20px;
+  color: #cebfbf;
+  margin-bottom: 15px;
+  text-transform: uppercase;}
+
+.icon-group {
+  display: flex;
+  justify-content: center; /* Pusatkan ikon */
+  align-items: center;
+  gap: 15px; /* Jarak antar ikon */
+  flex-wrap: wrap; /* Agar otomatis turun jika layar sempit */}
+
+.payment-icon {
+  height: 40px; /* Atur tinggi seragam */
+  width: auto;
+  filter: grayscale(100%); /* Opsional: buat hitam putih */
+  transition: filter 0.3s ease;
+  cursor: pointer;}
+
+.payment-icon:hover {
+  filter: grayscale(0%); /* Berwarna saat di-hover */}
+
+/* Responsif untuk layar HP */
+@media (max-width: 768px) {
+  .icon-group {gap: 10px;}
+  .payment-icon {height: 25px;}  }
+
+
+
+
+  
+  
+    
+  
